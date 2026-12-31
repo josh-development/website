@@ -3140,14 +3140,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-config-prettier@npm:^8.10.2":
-  version: 8.10.2
-  resolution: "eslint-config-prettier@npm:8.10.2"
+"eslint-config-prettier@npm:^10.3.0":
+  version: 10.3.0
+  resolution: "eslint-config-prettier@npm:10.3.0"
   peerDependencies:
     eslint: ">=7.0.0"
   bin:
     eslint-config-prettier: bin/cli.js
-  checksum: a92b7e8a996e65adf79de1579524235687e9d3552d088cfab4f170da60d23762addb4276169c8ca3a9551329dda8408c59f7e414101b238a6385379ac1bc3b16
+  checksum: 5380a1a0a8e7b19d9f6d3e1919b2e130a0d9a25ba0f2f114133c226d0a0f818f0c4ab37dc1204d8c312af868ece79f7005763f42a59eaada61cc309e9a4fa924
   languageName: node
   linkType: hard
 
@@ -8091,7 +8091,7 @@ __metadata:
     "@typescript-eslint/parser": ^5.62.0
     autoprefixer: ^10.6.2
     eslint: ^8.57.1
-    eslint-config-prettier: ^8.10.2
+    eslint-config-prettier: ^10.3.0
     eslint-plugin-prettier: ^4.2.5
     highlight.js: ^11.9.0
     husky: ^8.0.3
